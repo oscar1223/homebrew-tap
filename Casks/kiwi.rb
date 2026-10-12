@@ -30,7 +30,7 @@ cask "kiwi" do
   end
 
   name "kiwi"
-  desc "Agente de código local-first para la terminal"
+  desc "Local-first coding agent for the terminal"
   homepage "https://github.com/oscar1223/kiwi"
 
   livecheck do
