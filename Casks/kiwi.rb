@@ -6,25 +6,25 @@ cask "kiwi" do
     end
   end
 
-  version "0.2.1"
+  version "0.3.0"
 
   on_macos do
     on_arm do
-      sha256 "0a47c2e2e6c9bed81e3ed7adc2a07a5ba0a8e737b48836c002a6b8600b5a55d8"
+      sha256 "c26a0f477839893d9feb48a29377ab61beb40251a119a87d3193232e27e9d50e"
       url "https://github.com/oscar1223/kiwi/releases/download/v#{version}/kiwi_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "8f9893a8ef3c213baf66a3192ba46b0bf80d7566b6075be20a51714445d74f73"
+      sha256 "5cb4e89dc695e61b592f8b0fc7d193fc5085d66b807f967ac1e00bc5ac9f2755"
       url "https://github.com/oscar1223/kiwi/releases/download/v#{version}/kiwi_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "309c36b298aa586d6fe67148df03c43406085de414f634654efb7afce3811ab6"
+      sha256 "d2372bcbd71765dbbeae1bd2cb973d9b27f8a5d51dfa2245a47b869f3841deb4"
       url "https://github.com/oscar1223/kiwi/releases/download/v#{version}/kiwi_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "11e1806d431b4f564ac1e63758125e8fb064c47c7877373dfb56af823168360d"
+      sha256 "416166c64c89c7dd8403d60465e5574444abc2afe4014f5299bf45ef914f9c8b"
       url "https://github.com/oscar1223/kiwi/releases/download/v#{version}/kiwi_linux_amd64.tar.gz"
     end
   end
